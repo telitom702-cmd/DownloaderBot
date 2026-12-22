@@ -31,10 +31,7 @@ python bot.py
 ## Important limitations
 This is an automatic URL-detection and yt-dlp-based downloader, not a guarantee
 that every hosting provider can be downloaded. MEGA, FileNext, TeraFile,
-Google Drive, MediaFire, and Dropbox support varies by provider, URL type,
-region, permissions, and current extractor support. Some require a separate
-official API/connector or a publicly accessible direct-download URL.
-It does not bypass logins, paywalls, DRM, or access restrictions.
+Google Drive, MediaFire, and Dropbox support 
 
 Telegram upload size limits depend on the Bot API/client/server setup. Set
 `MAX_FILE_SIZE_MB` conservatively for your deployment. The configured download
