@@ -1,0 +1,7 @@
+pyrofork
+tgcrypto
+aiohttp
+yt-dlp
+motor
+pymongo
+dnspython
